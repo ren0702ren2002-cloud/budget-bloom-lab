@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy - Budget Bloom Autopilot</title>
+<style>
+  body { font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 46rem; margin: 2rem auto; padding: 0 1rem; color: #1b2a24; }
+  h1 { color: #0F3D2E; } h2 { color: #0F3D2E; margin-top: 2rem; font-size: 1.2rem; }
+  a { color: #0F6B4E; } .muted { color: #5b6b64; }
+</style>
+</head>
+<body>
+<h1>Privacy Policy</h1>
+<p class="muted">Budget Bloom Autopilot &middot; Last updated: December 19, 2026</p>
+
+<p>Budget Bloom Autopilot ("the app") is a private, single-user production tool operated by the owner of the
+YouTube channel <strong>Budget Bloom Lab</strong>. It prepares the channel's own videos and uploads them to that
+channel as <strong>private</strong> videos for the owner to review. It is not offered to other users, and no
+one other than the channel owner can sign in to it.</p>
+
+<p>The app uses YouTube API Services. By using the app you agree to be bound by the
+<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. The
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a> describes how Google handles data.</p>
+
+<h2>1. What information the app accesses</h2>
+<ul>
+  <li><strong>The owner's own YouTube channel</strong>, through Google OAuth with the scopes
+    <code>youtube.upload</code> and <code>youtube.force-ssl</code>. The app uses them to upload the channel's
+    own videos as private, set their thumbnails and caption tracks, and list the channel's own recent uploads so the
+    same video is never uploaded twice.</li>
+  <li><strong>Public YouTube data</strong> (titles, channel names, publish dates, view counts and durations of
+    public videos) from YouTube search results for a topic keyword, read with an API key. It is used only to
+    summarize which topics and formats are currently popular before writing a script.</li>
+</ul>
+<p>The app does not access viewers' personal data, comments, subscribers, messages, or any account other than
+the owner's.</p>
+
+<h2>2. How the information is used</h2>
+<p>Only to produce and upload the owner's own videos and to plan their topics. The app does not sell, share,
+rent or disclose any information to third parties, and does not use it for advertising or profiling.</p>
+
+<h2>3. Storage and retention</h2>
+<ul>
+  <li>The OAuth client ID, client secret and refresh token are stored only as encrypted GitHub Actions secrets in
+    the owner's private repository. They are never written to files, logs or source code.</li>
+  <li>Public YouTube search data is kept only as short research notes and is deleted or refreshed within 30 days.</li>
+  <li>Generated video files are kept as build artifacts for at most 14 days.</li>
+</ul>
+
+<h2>4. Cookies and tracking</h2>
+<p>The app has no public user interface and does not set cookies or use tracking or analytics on any device.</p>
+
+<h2>5. Revoking access and deleting data</h2>
+<p>The owner can revoke the app's access to the YouTube account at any time from the
+<a href="https://security.google.com/settings/security/permissions">Google security settings page</a>.
+Revoking access makes the stored refresh token useless; the owner then deletes the repository secrets.
+To ask for deletion of any stored data, contact the address below; it is deleted within 7 days.</p>
+
+<h2>6. Changes</h2>
+<p>Any change to this policy is published on this page with a new "Last updated" date.</p>
+
+<h2>7. Contact</h2>
+<p><a href="mailto:ren0702ren2002@gmail.com">ren0702ren2002@gmail.com</a></p>
+</body>
+</html>
